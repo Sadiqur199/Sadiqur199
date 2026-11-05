@@ -15,7 +15,7 @@
 <p>
   <a href="https://devsadiq.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-devsadiq.com-2F81F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/sadiqur-rahman-3255b11a3"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:sadiqD71@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:sadiqurrhaman199@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://wa.me/8801775070762"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
   <!-- <a href="https://drive.google.com/file/d/1G21mJJwhQdl_kEXxXm-cNxpmWa3GHwTp/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-Download-24292f?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" /></a> -->
 </p>
@@ -33,7 +33,7 @@ I'm a **Full Stack Developer from Dhaka, Bangladesh** with **3+ years of experie
 - 🧩 Hands-on experience with **WordPress** development
 - 📱 Leveling up in **React Native** for cross-platform mobile apps
 - 🌐 Portfolio & all projects: **[devsadiq.com](https://devsadiq.netlify.app/)**
-- 💬 WhatsApp: **+880 1775 070762** · 📫 **sadiqD71@gmail.com**
+- 💬 WhatsApp: **+880 1775 070762** · 📫 **sadiqurrhaman199@gmail.com**
 
 ---
 
@@ -51,7 +51,7 @@ I'm a **Full Stack Developer from Dhaka, Bangladesh** with **3+ years of experie
 | 🗂️ **Management Systems** | School, hospital, HR, inventory & other management platforms |
 | 🧩 **WordPress** | Custom themes, plugins, speed & SEO optimization |
 
-**📩 Have a project in mind? [WhatsApp me](https://wa.me/8801775070762) · [Email me](mailto:sadiqD71@gmail.com) · [LinkedIn](https://linkedin.com/in/sadiqur-rahman-3255b11a3)**
+**📩 Have a project in mind? [WhatsApp me](https://wa.me/8801775070762) · [Email me](mailto:sadiqurrhaman199@gmail.com) · [LinkedIn](https://linkedin.com/in/sadiqur-rahman-3255b11a3)**
 
 </div>
 
