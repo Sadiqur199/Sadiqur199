@@ -89,14 +89,14 @@ Ranking of my public repositories by **number of my commits**.
 | 🥈 | [Bd-shop](https://github.com/Sadiqur199/Bd-shop) | **60** | `███████████████` | 2 | JavaScript |
 | 🥉 | [ToyCar](https://github.com/Sadiqur199/ToyCar) | **51** | `█████████████░░` | 1 | JavaScript |
 | #4 | [ecommerce-Front-end-part](https://github.com/Sadiqur199/ecommerce-Front-end-part) | **41** | `██████████░░░░░` | 1 | JavaScript |
-| #5 | [Landing-Page](https://github.com/Sadiqur199/Landing-Page) | **23** | `██████░░░░░░░░░` | 1 | JavaScript |
-| #6 | [Sadiqur-Rahman-Frontend-Developer](https://github.com/Sadiqur199/Sadiqur-Rahman-Frontend-Developer) | **21** | `█████░░░░░░░░░░` | 1 | JavaScript |
-| #7 | [toy-car-server](https://github.com/Sadiqur199/toy-car-server) | **15** | `████░░░░░░░░░░░` | 1 | JavaScript |
-| #8 | [Travel-web](https://github.com/Sadiqur199/Travel-web) | **15** | `████░░░░░░░░░░░` | 2 | SCSS |
-| #9 | [Clothing-web](https://github.com/Sadiqur199/Clothing-web) | **14** | `███░░░░░░░░░░░░` | 2 | JavaScript |
-| #10 | [Fitness-Exercises](https://github.com/Sadiqur199/Fitness-Exercises) | **13** | `███░░░░░░░░░░░░` | 2 | JavaScript |
+| #5 | [Sadiqur199](https://github.com/Sadiqur199/Sadiqur199) | **32** | `████████░░░░░░░` | 0 | Python |
+| #6 | [Landing-Page](https://github.com/Sadiqur199/Landing-Page) | **23** | `██████░░░░░░░░░` | 1 | JavaScript |
+| #7 | [Sadiqur-Rahman-Frontend-Developer](https://github.com/Sadiqur199/Sadiqur-Rahman-Frontend-Developer) | **21** | `█████░░░░░░░░░░` | 1 | JavaScript |
+| #8 | [toy-car-server](https://github.com/Sadiqur199/toy-car-server) | **15** | `████░░░░░░░░░░░` | 1 | JavaScript |
+| #9 | [Travel-web](https://github.com/Sadiqur199/Travel-web) | **15** | `████░░░░░░░░░░░` | 2 | SCSS |
+| #10 | [Clothing-web](https://github.com/Sadiqur199/Clothing-web) | **14** | `███░░░░░░░░░░░░` | 2 | JavaScript |
 
-<sub>Total commits in top 10 repos: **314** · auto-updated by GitHub Actions</sub>
+<sub>Total commits in top 10 repos: **333** · auto-updated by GitHub Actions</sub>
 <!--LEADERBOARD:END-->
 
 ---
@@ -106,7 +106,7 @@ Ranking of my public repositories by **number of my commits**.
 <!--STATS:START-->
 | 🏆 Total Contributions | 💻 Commits | 🔒 Private Contributions | 🔀 Pull Requests | 🐛 Issues | 👀 Code Reviews |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **3,874** | **765** | **3,004** | **0** | **0** | **0** |
+| **3,885** | **765** | **3,015** | **0** | **0** | **0** |
 
 **Contributions per year**
 
@@ -115,7 +115,7 @@ Ranking of my public repositories by **number of my commits**.
 2023  ████████░░░░░░░░░░░░░░░░  680
 2024  ██░░░░░░░░░░░░░░░░░░░░░░  194
 2025  ███████████░░░░░░░░░░░░░  946
-2026  ████████████████████████  2,017
+2026  ████████████████████████  2,028
 ```
 
 <sub>Lifetime numbers since 2022 · auto-updated by GitHub Actions</sub>
